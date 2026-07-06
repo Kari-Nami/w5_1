@@ -1,0 +1,18 @@
+body {
+    font-family: sans-serif;
+}
+
+select {
+    padding: 0.2rem 0.5rem;
+    border-radius: 1rem;
+}
+
+.prop-row {
+    display: flex;
+    align-items: flex-start;
+}
+
+.prop-row .prop-name {
+    width: 15%;
+    font-weight: bold;
+}
